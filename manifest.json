@@ -1,0 +1,16 @@
+{
+	"id": "tidal",
+	"name": "TIDAL",
+	"version": "0.1.0",
+	"description": "Browse TIDAL and play its unencrypted streams on the TV",
+	"protocol": 2,
+	"features": ["dashboard", "screen", "playback"],
+	"permissions": ["network", "storage"],
+	"network": {
+		"domains": ["auth.tidal.com", "openapi.tidal.com", "listen.tidal.com", "resources.tidal.com", "link.tidal.com"]
+	},
+	"entryScreenId": "browse",
+	"icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><rect width=\"48\" height=\"48\" rx=\"10\" fill=\"#000000\"/><path d=\"M14 30V18M21 34V16M28 30V18M35 34V16\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+	"primaryColor": "#000000",
+	"secondaryColor": "#101010"
+}
